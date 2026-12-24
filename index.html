@@ -39,8 +39,8 @@
   </script>
   <link rel="preload" href="/fonts/MonaSans-VF.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/JetBrainsMono-VF.woff2" as="font" type="font/woff2" crossorigin />
-  <script type="module" crossorigin src="/assets/index-xB2bqOVK.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-Bk7wWLiJ.css">
+  <script type="module" crossorigin src="/assets/index-BT-S8Phk.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-UndIJiTM.css">
 </head>
 <body>
   <a class="pular" href="#work" data-t="a11y.skip">Skip to work</a>
@@ -57,7 +57,7 @@
 
   <!-- HUD fixo -->
   <header class="hud" id="hud">
-    <a class="hud__id" href="#top" aria-label="Henrique Benur, top">
+    <a class="hud__id" href="#top">
       <span class="tally tally--ar"></span>
       <span class="hud__nome">Henrique Benur</span>
       <span class="hud__estado"><span data-t="hud.onair">On air</span> · <span data-t="hud.open">Open to remote work</span></span>
@@ -68,7 +68,7 @@
       <a href="#contact"><i>03</i> <span data-t="nav.contact">Contact</span></a>
     </nav>
     <div class="hud__dir">
-      <button class="hud__lang" id="btnLang" type="button" data-t-label="a11y.lang"><span data-l="en">EN</span><span data-l="pt">PT</span></button>
+      <button class="hud__lang" id="btnLang" type="button" data-t-label="a11y.lang"><span data-l="en">EN</span> <span data-l="pt">PT</span></button>
       <span class="hud__tc" id="tcScroll" aria-hidden="true">TC 00:00:00:00</span>
     </div>
   </header>
@@ -210,11 +210,11 @@
         <button class="rotulo case__voltar" id="caseVoltar" type="button">← <span data-t="case.back">Back</span> <kbd>Esc</kbd></button>
         <span class="rotulo" id="caseIndice">01 / 10</span>
       </div>
-      <header class="case__cab">
+      <div class="case__cab">
         <p class="rotulo" id="caseCategoria"></p>
         <h2 class="case__titulo" id="caseTitulo"></h2>
         <p class="case__linha" id="caseLinha"></p>
-      </header>
+      </div>
       <div class="player" id="player">
         <div class="player__tela" id="playerTela">
           <canvas class="player__led" id="playerLed" aria-hidden="true"></canvas>
@@ -222,7 +222,7 @@
         </div>
         <div class="player__controles">
           <button class="player__btn" id="playerPlay" type="button" aria-label="Play">▶</button>
-          <div class="player__trilho" id="playerTrilho" role="slider" tabindex="0" aria-label="Seek">
+          <div class="player__trilho" id="playerTrilho" role="slider" tabindex="0" data-t-label="case.seek" aria-label="Seek" aria-valuemin="0" aria-valuemax="60" aria-valuenow="0">
             <div class="player__feito" id="playerFeito"></div><div class="player__cabeca" id="playerCabeca"></div>
           </div>
           <span class="rotulo player__tc" id="playerTC">00:00:00:00</span>
@@ -275,7 +275,8 @@
     </div>
     <div class="janela__tela" id="janelaTela">
       <video id="janelaVideo" playsinline preload="none"></video>
-      <button class="janela__centro" id="janelaCentro" type="button" tabindex="-1" aria-label="Play"><span aria-hidden="true">▶</span></button>
+      <i class="janela__busca" aria-hidden="true"></i>
+      <button class="janela__centro" id="janelaCentro" type="button" tabindex="-1" aria-label="Play"><span aria-hidden="true">▶</span><em class="rotulo janela__pedesom" data-t="reel.sound">Tap for sound</em></button>
       <div class="janela__fim" id="janelaFim" hidden>
         <p class="janela__fimtxt" data-t="reel.end">That was one minute.</p>
         <div>
