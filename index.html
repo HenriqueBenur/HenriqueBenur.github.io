@@ -4,11 +4,11 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Henrique Benur — Motion Designer & Creative Technologist</title>
-  <meta name="description" content="Motion designer from Belém, Brazil. Event LED screens, campaign films, identities in motion and AI-assisted production pipelines. Open to remote work." />
+  <meta name="description" content="Motion designer from Belém, Brazil. Event LED screens, campaign films, 3D product pieces, identities in motion and AI-assisted production pipelines. Open to remote work." />
   <meta name="theme-color" content="#07080A" />
   <meta property="og:type" content="website" />
   <meta property="og:title" content="Henrique Benur — Motion Designer & Creative Technologist" />
-  <meta property="og:description" content="Motion for screens that have to hold a room. Event LED walls, campaign films and identities in motion." />
+  <meta property="og:description" content="Motion for screens that have to hold a room. Event LED walls, campaign films, 3D product pieces and identities in motion." />
   <meta property="og:image" content="https://henriquebenur.com/og.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -31,16 +31,16 @@
       "url": "https://henriquebenur.com/",
       "image": { "@type": "ImageObject", "url": "https://henriquebenur.com/img/henrique-benur.jpg", "width": 720, "height": 900, "caption": "Henrique Benur, motion designer" },
       "jobTitle": "Motion Designer & Creative Technologist",
-      "description": "Motion designer from Belém, Brazil: event LED screens, campaign films and identities in motion.",
-      "knowsAbout": ["Motion design", "Event LED screens", "Brand identity animation", "Video editing", "Creative coding"],
+      "description": "Motion designer from Belém, Brazil: event LED screens, campaign films, 3D product pieces and identities in motion.",
+      "knowsAbout": ["Motion design", "Event LED screens", "Brand identity animation", "3D product motion", "Video editing", "Creative coding"],
       "sameAs": ["https://www.linkedin.com/in/henrique-benur"]
     }
   }
   </script>
   <link rel="preload" href="/fonts/MonaSans-VF.woff2" as="font" type="font/woff2" crossorigin />
   <link rel="preload" href="/fonts/JetBrainsMono-VF.woff2" as="font" type="font/woff2" crossorigin />
-  <script type="module" crossorigin src="/assets/index-DH8ao7-p.js"></script>
-  <link rel="stylesheet" crossorigin href="/assets/index-BG9Xzrqx.css">
+  <script type="module" crossorigin src="/assets/index-xB2bqOVK.js"></script>
+  <link rel="stylesheet" crossorigin href="/assets/index-Bk7wWLiJ.css">
 </head>
 <body>
   <a class="pular" href="#work" data-t="a11y.skip">Skip to work</a>
@@ -79,7 +79,6 @@
       <div class="hero__pin">
         <canvas class="hero__painel" id="painel" aria-hidden="true"></canvas>
         <video class="hero__video" id="reel" muted loop playsinline preload="auto" crossorigin="anonymous" aria-hidden="true" data-lenis-prevent></video>
-        <button class="rotulo hero__fechar" id="reelFechar" type="button" hidden>✕ <span data-t="hero.close">Close</span> <kbd>Esc</kbd></button>
         <div class="hero__veu" aria-hidden="true"></div>
         <div class="hero__moldura" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
         <div class="hero__topo">
@@ -91,7 +90,7 @@
             <span class="sr">Henrique Benur — </span><span class="hero__papel" data-t="hero.role">Motion Designer & Creative Technologist</span>
             <span class="hero__linha" data-t="hero.line">Motion for screens that have to hold a room.</span>
           </h1>
-          <p class="hero__sub" data-t="hero.sub">Event LED walls, campaign films and identities in motion.</p>
+          <p class="hero__sub" data-t="hero.sub">Event LED walls, campaign films, 3D product pieces and identities in motion.</p>
           <button class="botao botao--ambar hero__play" id="reelCheia" type="button" data-cursor="play">▶ <span data-t="hero.play">Play reel</span> <small>2025—26 · 1:00</small></button>
         </div>
         <div class="hero__dica rotulo" aria-hidden="true"><span data-t="hero.lens">Move the cursor: it sharpens the signal</span></div>
@@ -176,6 +175,7 @@
             <li><span class="rotulo">P2</span><span data-t="about.pipe2"></span></li>
             <li><span class="rotulo">P3</span><span data-t="about.pipe3"></span></li>
             <li><span class="rotulo">P4</span><span data-t="about.pipe4"></span></li>
+            <li><span class="rotulo">P5</span><span data-t="about.pipe5"></span></li>
           </ol>
         </div>
       </div>
@@ -245,6 +245,14 @@
         <h3 class="rotulo" data-t="case.frames">Frame breakdown</h3>
         <div class="quadros__palco" id="quadrosPalco"></div>
       </div>
+      <section class="fale" aria-labelledby="faleTitulo">
+        <h3 class="fale__titulo" id="faleTitulo" data-t="case.askTitle">Need something like this?</h3>
+        <div class="fale__botoes">
+          <a class="botao botao--ambar" id="faleWhats">WhatsApp ↗</a>
+          <a class="botao" id="faleEmail" data-t="contact.email">Email</a>
+          <button class="botao" id="faleLink" type="button" data-t="case.copyLink">Copy link to this case</button>
+        </div>
+      </section>
       <a class="proximo" id="caseProximo" href="#">
         <span class="rotulo" data-t="case.next">Next program</span>
         <span class="proximo__titulo" id="caseProximoTitulo"></span>
@@ -252,6 +260,51 @@
       </a>
     </div>
   </div>
+
+  <!-- Reel em pop-up: encolhe para o canto e continua tocando -->
+  <div class="janela__veu" id="janelaVeu" hidden></div>
+  <section class="janela" id="janela" role="dialog" data-t-label="hero.reel" aria-label="Showreel" hidden>
+    <div class="janela__barra" id="janelaBarra">
+      <span class="tally tally--ar"></span>
+      <span class="rotulo janela__nome">PGM 1 · <span data-t="hero.reel">Showreel</span></span>
+      <button class="rotulo janela__agora" id="janelaAgora" type="button"><span data-t="hero.now">On screen</span>: <b id="janelaAgoraNome">—</b></button>
+      <span class="janela__acoes">
+        <button class="janela__btn" id="janelaMini" type="button">↙</button>
+        <button class="janela__btn" id="janelaFechar" type="button" data-t-label="hero.close" aria-label="Close">✕</button>
+      </span>
+    </div>
+    <div class="janela__tela" id="janelaTela">
+      <video id="janelaVideo" playsinline preload="none"></video>
+      <button class="janela__centro" id="janelaCentro" type="button" tabindex="-1" aria-label="Play"><span aria-hidden="true">▶</span></button>
+      <div class="janela__fim" id="janelaFim" hidden>
+        <p class="janela__fimtxt" data-t="reel.end">That was one minute.</p>
+        <div>
+          <button class="botao botao--ambar" id="janelaContato" type="button" data-t="talk.btn">Contact me</button>
+          <button class="botao" id="janelaTrabalhos" type="button" data-t="reel.work">See the work</button>
+          <button class="botao" id="janelaDeNovo" type="button" data-t="reel.again">Watch again</button>
+        </div>
+      </div>
+    </div>
+    <div class="janela__controles">
+      <button class="janela__btn" id="janelaPlay" type="button">▶</button>
+      <div class="player__trilho janela__trilho" id="janelaTrilho" role="slider" tabindex="0" aria-label="Showreel timeline" aria-valuemin="0" aria-valuemax="60" aria-valuenow="0">
+        <div class="agulha__marcas janela__marcas" id="janelaMarcas"></div><div class="player__feito" id="janelaFeito"></div><div class="player__cabeca" id="janelaCabeca"></div>
+      </div>
+      <span class="rotulo janela__tc" id="janelaTC">00:00:00 / 01:00</span>
+      <button class="janela__btn rotulo" id="janelaSom" type="button"><span data-t="case.sound">Sound</span> <b>ON</b></button>
+      <button class="janela__btn janela__btn--cheia" id="janelaCheia" type="button" data-t-label="hero.full" aria-label="Fullscreen">⤢</button>
+    </div>
+  </section>
+
+  <!-- Talkback: contato sempre à mão -->
+  <aside class="talk" id="talk" data-t-label="talk.btn" aria-label="Contact">
+    <div class="talk__painel" id="talkPainel" hidden>
+      <p class="talk__cab"><span class="rotulo"><span class="tally"></span> Talkback</span><span class="rotulo" id="talkHora"></span></p>
+      <p class="talk__frase" data-t="talk.line"></p>
+      <ul class="talk__lista" id="talkLista"></ul>
+    </div>
+    <button class="talk__btn" id="talkBtn" type="button" aria-expanded="false" aria-controls="talkPainel"><span class="tally tally--ar" aria-hidden="true"></span><span class="talk__abre" data-t="talk.btn">Contact me</span><span class="talk__fecha" data-t="hero.close">Close</span></button>
+  </aside>
 
   <div class="cursor" id="cursor" aria-hidden="true"><span class="cursor__rotulo" id="cursorRotulo"></span></div>
 </body>
